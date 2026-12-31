@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "designone",
+  "name": "DesignOne",
+  "summary": "React landing page. Marked deprecated in its last commit.",
+  "type": "web",
+  "status": "archived",
+  "version": "0.1.0",
+  "progress": null,
+  "lastUpdated": "2026-12-31",
+  "links": {
+    "live": null,
+    "play": null,
+    "store": null,
+    "repo": "https://github.com/sweathkumar/DesignOne"
+  },
+  "release": {
+    "track": null,
+    "versionCode": null,
+    "testersOptedIn": null,
+    "testersNeeded": null
+  },
+  "done": [],
+  "next": [],
+  "blockers": [],
+  "needsMe": []
+}
